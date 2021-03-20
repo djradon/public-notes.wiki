@@ -1,6 +1,6 @@
 == Javascript ==
 === Introductory ===
-* https://docs.microsoft.com/en-gb/learn/modules/intro-to-nodejs
+* https://docs.microsoft.com/en-gb/learn/modules/intro-to-nodejs (part of [[https://docs.microsoft.com/en-gb/learn/paths/build-javascript-applications-nodej MS's "build javascript applications" learning pathhttps://docs.microsoft.com/en-gb/learn/paths/build-javascript-applications-nodejs]]
 * 
 
 === Javascript testing ===
@@ -8,5 +8,15 @@
 
 === Javascript certification ===
 * https://openjsf.org/certification/
-* https://hackr.io/blog/best-javascript-certification includes
+* https://hackr.io/blog/best-javascript-certification mentions
 ** 
+
+== node.js ==
+[[https://docs.microsoft.com/en-gb/learn/advocates/intro-to-nodejs/media/event-loop.svg]]
+=== node.js setup ===
+* https://docs.microsoft.com/en-us/windows/nodejs/setup-on-wsl2
+
+== Python ==
+=== Introductory ===
+* https://www.zdnet.com/article/microsoft-we-want-you-to-learn-python-programming-language-for-free/
+
