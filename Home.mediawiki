@@ -2,4 +2,5 @@
 A mixed miscellany of notes, resources, etc
 
 == resources ==
-* [[Learning_languages]]
+* [[Language_resources]]
+* [[Authentication,_authorization,_and_access_control]]

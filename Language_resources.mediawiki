@@ -1,0 +1,12 @@
+== Javascript ==
+=== Introductory ==
+* https://docs.microsoft.com/en-gb/learn/modules/intro-to-nodejs
+* 
+
+=== Javascript testing ===
+* https://medium.com/welldone-software/an-overview-of-javascript-testing-7ce7298b9870
+
+=== Javascript certification ===
+* https://openjsf.org/certification/
+* https://hackr.io/blog/best-javascript-certification includes
+** 
