@@ -1,0 +1,5 @@
+= public-notes wiki homepage =
+A mixed miscellany of notes, resources, etc
+
+== resources ==
+* [[Learning languages]]
