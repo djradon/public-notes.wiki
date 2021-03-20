@@ -2,4 +2,4 @@
 A mixed miscellany of notes, resources, etc
 
 == resources ==
-* [[Learning languages]]
+* [[Learning_languages]]
