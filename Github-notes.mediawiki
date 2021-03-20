@@ -1,2 +1,2 @@
-= Github notes =
+== Thoughts ==
 * Github's [https://docs.github.com/en/github/building-a-strong-community/editing-wiki-content editing-wiki-content page] references the fact that Mediawiki syntax is supported, but couldn't find a decent list of supported syntax 
